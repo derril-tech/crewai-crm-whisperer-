@@ -1,8 +1,6 @@
 # # 🎯 CRM Whisperer
 **Powered by CrewAI + OpenAI**
 
-🌐 **[View Live Application](https://crewai-crm-whisperer.vercel.app/)**
-
 > **Walk into every sales call knowing the account already.** Enter a company name and LinkedIn URL, and get a research-backed briefing with stakeholder maps, discovery agendas, and strategic talking points—in under a minute. ⚡
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -282,7 +280,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 **⭐ Star this repo if you find it useful!**
 
-[Live Demo](https://crewai-crm-whisperer.vercel.app/)
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/derril-tech)
 
 </div>
